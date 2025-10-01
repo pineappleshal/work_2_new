@@ -113,7 +113,7 @@ for i in range(8):
 print('Am_lst_2:', Am_lst_2)
 print('C_ost_lst_2:', C_ost_lst_2)
 
-#Контейнер табличного вывода
+#Контейнер табличног вывода
 import pandas as pd
 Y = range(1, 7)
 table1 = list(zip(Y, C_ost_lst, Am_lst))
